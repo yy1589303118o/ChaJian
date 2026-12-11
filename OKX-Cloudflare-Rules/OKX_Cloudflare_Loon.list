@@ -1,0 +1,47 @@
+
+# ==========================================
+# OKX + CLOUDFLARE DIRECT
+# Loon Remote Rule Set
+# ==========================================
+
+# OKX 主站
+DOMAIN-SUFFIX,okx.com
+DOMAIN-SUFFIX,okex.com
+DOMAIN-SUFFIX,okcoin.com
+
+# OKX 静态资源
+DOMAIN-SUFFIX,okxstatic.com
+DOMAIN-SUFFIX,okxcdn.com
+
+# OKX DNS
+DOMAIN-SUFFIX,okx-dns.com
+DOMAIN-SUFFIX,okx-dns1.com
+DOMAIN-SUFFIX,okx-dns2.com
+
+# OKX Cloudflare CDN
+DOMAIN-SUFFIX,okx.com.cdn.cloudflare.net
+DOMAIN,www.okx.com.cdn.cloudflare.net
+DOMAIN,web3.okx.com.cdn.cloudflare.net
+DOMAIN,wspri.okx.com.cdn.cloudflare.net
+DOMAIN,wsdexpri.okx.com.cdn.cloudflare.net
+DOMAIN,wsspri.okx.com.cdn.cloudflare.net
+
+# OKX API / WebSocket
+DOMAIN,openapi.okx.com
+DOMAIN,ws.okx.com
+DOMAIN,wspap.okx.com
+DOMAIN,wsus.okx.com
+DOMAIN,wsuspap.okx.com
+DOMAIN,wseea.okx.com
+DOMAIN,wseeapap.okx.com
+
+# OKX 生态
+DOMAIN-SUFFIX,oklink.com
+DOMAIN-SUFFIX,okx.ac
+DOMAIN-SUFFIX,okx.cab
+DOMAIN-SUFFIX,xlayer.tech
+
+# Cloudflare 自身服务
+DOMAIN-SUFFIX,cloudflare.com
+DOMAIN,cloudflare-dns.com
+DOMAIN,one.one.one.one
