@@ -46,17 +46,17 @@ DOMAIN-SUFFIX,cloudflare.com
 DOMAIN,cloudflare-dns.com
 DOMAIN,one.one.one.one
 
-DOMAIN,d1w1p0smpsoh5j.cloudfront.net,DIRECT
-DOMAIN,d1nil3qbkxfj92.cloudfront.net,DIRECT
-DOMAIN,d3f0nrrzpmxcu1.cloudfront.net,DIRECT
-DOMAIN,d2p7qknqur0nu9.cloudfront.net,DIRECT
-DOMAIN,vod-license-m.bytepluscdn.com,DIRECT
-DOMAIN,toblog.tobsnssdk.com,DIRECT
-DOMAIN,videocloud-i18n.byteplusvod.com,DIRECT
-DOMAIN,contendvc.cnouyi.pizza,DIRECT
-DOMAIN,cloudauth-device.cn-hongkong.aliyuncs.com,DIRECT
-DOMAIN,h64.online-metrix.net,DIRECT
-DOMAIN,aa.online-metrix.net,DIRECT
+DOMAIN,d1w1p0smpsoh5j.cloudfront.net
+DOMAIN,d1nil3qbkxfj92.cloudfront.net
+DOMAIN,d3f0nrrzpmxcu1.cloudfront.net
+DOMAIN,d2p7qknqur0nu9.cloudfront.net
+DOMAIN,vod-license-m.bytepluscdn.com
+DOMAIN,toblog.tobsnssdk.com
+DOMAIN,videocloud-i18n.byteplusvod.com
+DOMAIN,contendvc.cnouyi.pizza
+DOMAIN,cloudauth-device.cn-hongkong.aliyuncs.com
+DOMAIN,h64.online-metrix.net
+DOMAIN,aa.online-metrix.net
 
 
 
