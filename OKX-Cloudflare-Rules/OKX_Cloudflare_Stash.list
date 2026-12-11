@@ -1,0 +1,47 @@
+
+# ==========================================
+# OKX + CLOUDFLARE DIRECT
+# Stash Domain Text Rule Set
+# ==========================================
+
+# OKX 主站
++.okx.com
++.okex.com
++.okcoin.com
+
+# OKX 静态资源
++.okxstatic.com
++.okxcdn.com
+
+# OKX DNS
++.okx-dns.com
++.okx-dns1.com
++.okx-dns2.com
+
+# OKX Cloudflare CDN
++.okx.com.cdn.cloudflare.net
+www.okx.com.cdn.cloudflare.net
+web3.okx.com.cdn.cloudflare.net
+wspri.okx.com.cdn.cloudflare.net
+wsdexpri.okx.com.cdn.cloudflare.net
+wsspri.okx.com.cdn.cloudflare.net
+
+# OKX API / WebSocket
+openapi.okx.com
+ws.okx.com
+wspap.okx.com
+wsus.okx.com
+wsuspap.okx.com
+wseea.okx.com
+wseeapap.okx.com
+
+# OKX 生态
++.oklink.com
++.okx.ac
++.okx.cab
++.xlayer.tech
+
+# Cloudflare 自身服务
++.cloudflare.com
+cloudflare-dns.com
+one.one.one.one
