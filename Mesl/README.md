@@ -4,7 +4,6 @@
 
 ## 内容
 
-- **Steam 下载直连**：`steamcontent.com`、`steamstatic.com`、`steamcdn-a.akamaihd.net`、`steamchina.com` 等 Steam 下载 CDN 域名走 DIRECT；
 - **番茄小说拦截**：来自 Shadowrocket 模块 `[Rule]` 段的 22 条域名 / IP 规则（目标 REJECT）；
 - **OKX + Cloudflare 直连**：OKX 主站、API、WebSocket 及 CloudFront / Cloudflare 相关域名走 DIRECT。
 
